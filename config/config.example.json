@@ -1,0 +1,37 @@
+{
+    "monitored_folder": "C:\\caminho\\para\\snapshots",
+
+    "monitored_files": [
+        {
+            "name": "Planilha Exemplo",
+            "current_file": "C:\\caminho\\para\\snapshots\\planilha_snapshot.xlsm",
+            "backup_file": "C:\\caminho\\para\\backup\\planilha_snapshot_backup.xlsm",
+            "source_file": "C:\\caminho\\para\\origem\\planilha.xlsm"
+        }
+    ],
+
+    "notification_file": "notifications/last_audit_summary.json",
+    "log_file": "logs/audit_log.xlsx",
+    "error_log": "system_errors/error_log.txt",
+    "reports_folder": "reports",
+
+    "ignored_sheets": [
+        "_AuditMeta"
+    ],
+
+    "header_row": 1,
+    "min_header_count": 2,
+
+    "detect_copied_columns": true,
+    "copied_column_similarity_threshold": 0.85,
+    "suppress_content_in_copied_columns": true,
+
+    "track_content_in_new_sheets": true,
+    "track_content_in_added_columns": true,
+    "track_content_in_removed_columns": false,
+    "track_content_in_added_rows": true,
+    "track_content_in_removed_rows": false,
+
+    "monitor_polling_interval": 3,
+    "monitor_cooldown_seconds": 15
+}

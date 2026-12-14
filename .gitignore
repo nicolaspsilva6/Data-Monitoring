@@ -1,0 +1,35 @@
+# Bytecode e ambientes Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.env
+
+# Configurações locais com caminhos corporativos / internos
+config/config.json
+
+# Planilhas monitoradas, snapshots, backups e logs (dados corporativos)
+monitored/
+snapshots/
+backup/
+logs/
+reports/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# Notificações e logs de erro locais (podem conter usuário, hostname e caminhos)
+notifications/
+system_errors/
+*.log
+
+# Arquivos temporários do Excel / sistema
+~$*
+Thumbs.db
+.DS_Store
